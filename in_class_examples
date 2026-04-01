@@ -1,0 +1,32 @@
+//EE 329 In class Examples
+
+//4/1/2026
+
+
+// Set HIGH Speed
+
+GPIOA->OSPEEDR &= ~(0b11 << (3 * 2));
+
+GPIOA->OSPEEDR |= (0b10 << (3 * 2));
+
+
+GPIOA->OSPEEDR &= ~(0b00 << (3 * 2)); // And with 0
+
+
+// Enable Pull-Up
+
+GPIOA->PUPDR &= ~(0b11 << (3 * 2));
+
+GPIOA->PUPDR |= (0b01 << (3 * 2));
+
+
+//Enable Pull Down
+GPIOA->PUPDR &= ~(0b11 << (3 * 2));
+
+GPIOA->PUPDR |= (0b10 << (3 * 2));
+
+
+
+// Set PA3 High
+
+GPIOA->BSRR = (1 << 3);
